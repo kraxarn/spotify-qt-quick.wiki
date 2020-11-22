@@ -9,7 +9,7 @@ You are free to distribute the application in any form of your platform of choic
 | Qt5Widgets* | Some dialogs |
 | Qt5DBus* | D-Bus MPRIS support |
 | Qt5WebEngine* | Authentication |
-| spotify-qt | Main application logic |
+| [spotify-qt](https://github.com/kraxarn/spotify-qt) | Main application logic |
 
 * = Currently required, but planned to be removed, or be made optional, once it's stable.
 
