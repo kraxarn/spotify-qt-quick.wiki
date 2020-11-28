@@ -1,5 +1,7 @@
 You are free to distribute the application in any form of your platform of choice. You are welcome to, but not required to, open up an issue or pull request about the new package, so I can add it to the list of supported platforms and available packages.
 
+New versions are currently released pretty far apart from each other, at least until version 4.0 of spotify-qt is released, with improved support for other user interfaces.
+
 ## Dependencies
 
 | Name | Purpose |
